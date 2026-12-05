@@ -1,8 +1,16 @@
-Copyright (c) 2016-2026 André Vatter. All rights reserved.
+CV HACKS – cvhacks.com
+Copyright (c) 2016-2026 André Vatter
 
-This repository contains the published website cvhacks.com: texts, images,
-audio, templates and code. It is public only so that the website can be
-deployed from it. No license is granted. You may not copy, republish,
-modify or distribute any part of it without written permission.
+Licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License (CC BY-NC 4.0):
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
 
-Contact: info@cvhacks.com
+This covers the texts, images, audio, podcast, Word templates, cheat sheet
+and code in this repository. You may share and adapt them for
+non-commercial purposes if you credit André Vatter, link to
+https://www.cvhacks.com/ and indicate whether you made changes.
+
+Not covered: the CV HACKS name and logo, the fonts in /assets (they keep
+their own licenses), and quotes and figures from other sources.
+
+Commercial use needs written permission: info@cvhacks.com
