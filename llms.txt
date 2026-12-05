@@ -1,0 +1,45 @@
+# CV HACKS
+
+> A completely free guide to writing a résumé and cover letter that get past applicant tracking systems and convince the human reader, by André Vatter. It started as a book in 2016 and was rewritten for today. No sign-up, no paywall. Written in English for US, UK and international job seekers.
+
+The guide has 16 chapters, free browser-based tools (nothing is uploaded), free Word and Google Docs résumé templates, a printable cheat sheet, an FAQ and a free AI coach plugin for ChatGPT and Claude.
+
+## Guide chapters
+
+- [What Employers Really Look For in a Resume](https://www.cvhacks.com/the-one-rule/): Employers don't hire the best person. They hire the one who solves their problem. The one rule behind every résumé that gets interviews.
+- [Master Resume: Tailor Every Application in 30 Minutes](https://www.cvhacks.com/master-resume/): Build a master résumé once, then tailor every application in 30 minutes. Includes an AI trick to dig up the achievements you forgot.
+- [How to Beat the ATS: Applicant Tracking Systems Explained](https://www.cvhacks.com/ats-resume/): What applicant tracking systems really do, why the 75% rejection myth is wrong, and three rules to get your résumé past the machine.
+- [How to Use AI to Write Your Resume Without Sounding Like AI](https://www.cvhacks.com/ai-resume/): Use ChatGPT, Claude or Gemini for your résumé without sounding like a robot: what AI is good at, where it fails, whether to tell them, and four prompts to steal.
+- [What to Put on a Resume: Sections, Length and Summary](https://www.cvhacks.com/resume-sections/): The five sections every résumé needs, how long it should be, which contact details to list, and how to write a summary that makes them read on.
+- [How to Write Your Resume Work Experience Section](https://www.cvhacks.com/resume-work-experience/): Turn duties into achievements: which jobs to list, how to handle gaps, PAR success stories, action verbs and numbers, with an example.
+- [Resume Skills Section: What to List and How](https://www.cvhacks.com/resume-skills/): How to write a skills section the ATS finds and recruiters believe: soft skills with proof, job-specific skills, languages, tech and AI tools.
+- [Education and References on a Resume](https://www.cvhacks.com/resume-education/): Where education goes on your résumé, when to list your GPA and certificates, and how to prepare references, only when they ask.
+- [Should You Put a Photo on Your Resume?](https://www.cvhacks.com/resume-photo/): In the U.S., usually not. The arguments for and against a résumé photo, what changes abroad, and why you should skip the AI headshot.
+- [Resume Whitening and Hiring Discrimination](https://www.cvhacks.com/resume-discrimination/): Names still change callback rates, and AI screening repeats the bias. What the research shows, and how to decide whether to whiten your résumé.
+- [Resume Design: Layout, Fonts and Colors That Work](https://www.cvhacks.com/resume-design/): Résumé design that works for software and for humans: when design helps, when it hurts, and the rulebook for layout, fonts, colors and white space.
+- [How to Choose and Customize a Resume Template](https://www.cvhacks.com/resume-template-tips/): Free or premium, Word or Canva: where to find résumé templates, four checks before you pick one, and how to make it look like you.
+- [LinkedIn and Your Online Presence When Job Hunting](https://www.cvhacks.com/online-presence/): Recruiters will google you. How to clean up your online footprint and get your LinkedIn profile in shape before you apply.
+- [Resume Examples: Before and After Makeovers](https://www.cvhacks.com/resume-examples/): Three résumés before and after: a graduate, a career changer and an experienced manager. What was wrong, what changed, and the pattern behind it.
+- [How to Write a Short Cover Letter (With Example)](https://www.cvhacks.com/cover-letter/): How to write a short cover letter that recruiters actually read: a three-paragraph structure, a full example, and the phrases to avoid.
+- [Resume Checklist: What to Check Before You Hit Submit](https://www.cvhacks.com/resume-checklist/): PDF or Word, file name, metadata, portal fields, knockout questions, email applications, and what to do after you apply. The final checklist.
+
+## Free tools and the AI coach
+
+- [Free Resume Tools: Buzzword Checker, ATS Test & More](https://www.cvhacks.com/tools/): Free résumé tools that run in your browser: a robot-word checker, a bullet point fixer, an ATS test, AI prompts and an AI coach for Claude and ChatGPT. No sign-up, nothing is stored.
+- [Free Resume Buzzword Checker: Find AI and Robot Words](https://www.cvhacks.com/resume-buzzword-checker/): Paste your résumé or cover letter and find the chatbot words, empty claims and weak phrases that make recruiters roll their eyes. Free, no sign-up.
+- [Resume Bullet Point Generator: Turn Duties Into Results](https://www.cvhacks.com/resume-bullet-point-generator/): Turn a weak résumé line into a strong one: check your bullet point, then rebuild it with an action verb, what you did and the result. Free, no sign-up.
+- [Free ATS Resume Checker: See What the Robot Reads](https://www.cvhacks.com/ats-resume-checker/): Copy the text from your résumé PDF and see what an applicant tracking system reads: contact details, headings, strange symbols and job ad keywords. Free.
+- [ChatGPT Resume Prompts That Don’t Sound Like AI](https://www.cvhacks.com/resume-prompts/): 15 free ChatGPT, Claude and Gemini prompts for your résumé, cover letter and LinkedIn. They make the AI ask and criticize instead of inventing things.
+- [Free AI Resume Coach for Claude and ChatGPT](https://www.cvhacks.com/resume-coach/): A free skill for Claude and ChatGPT that checks your résumé against a job ad, rewrites weak lines and writes a short cover letter. It never invents facts.
+- [350+ Action Verbs for Your Resume (Searchable List)](https://www.cvhacks.com/action-verbs/): 357 action verbs for your résumé, sorted by skill. Search, filter by category and copy with one click. Plus the overused verbs to avoid.
+
+## More
+
+- [All Chapters: The Free Résumé Guide](https://www.cvhacks.com/chapters/): All 16 chapters of CV HACKS, the completely free guide to writing a résumé: ATS, AI, design, examples, cover letter and a checklist.
+- [Free Resume Templates for Word (ATS-Friendly)](https://www.cvhacks.com/templates/): Two free, modern résumé templates for Word, Pages and Google Docs, filled in with a real example. ATS-friendly, US Letter and A4. No sign-up.
+- [About André Vatter, Author of CV HACKS](https://www.cvhacks.com/about/): Who writes CV HACKS, the completely free résumé guide, and why it exists. Not a recruiter, just someone who has applied for a lot of jobs.
+- [CV HACKS Podcast: The Free Résumé Guide as a Conversation](https://www.cvhacks.com/podcast/): Rather listen than read? A 50-minute conversation about the free résumé guide CV HACKS, plus an audio version of every chapter.
+- [Free Resume Cheat Sheet (Printable PDF)](https://www.cvhacks.com/resume-cheat-sheet/): A free two-page résumé cheat sheet: the bullet formula, ATS rules, robot words to avoid, the cover letter in three paragraphs and a final checklist. PDF, no sign-up.
+- [Free Resume Templates and Cheat Sheet: Downloads](https://www.cvhacks.com/downloads/): Free downloads from CV HACKS: two ATS-friendly résumé templates for Word and a printable two-page résumé cheat sheet. No sign-up.
+- [Resume FAQ: Quick Answers to Common Questions](https://www.cvhacks.com/resume-faq/): How long should a résumé be? PDF or Word? GPA or not? Quick, honest answers to the most common résumé and cover letter questions.
+- [CV HACKS Coach on GitHub](https://github.com/avatter/cvhacks-coach): Source of the AI coach plugin, licensed CC BY-NC 4.0.
