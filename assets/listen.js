@@ -10,13 +10,14 @@
   wrap.className = 'fl';
   wrap.innerHTML =
     '<button type="button" class="fl-open"><span class="fl-ico">' + P + '</span><span class="fl-lbl">Listen</span><small class="fl-sub">' + min + ' min</small></button>' +
-    '<div class="fl-bar" role="region" aria-label="Audio player" hidden>' +
+    '<div class="fl-bar" role="region" aria-label="Audio player">' +
       '<button type="button" class="fl-play" aria-label="Pause">' + S + '</button>' +
       '<div class="fl-mid"><input type="range" min="0" max="100" value="0" step="1" aria-label="Seek"></div>' +
       '<span class="fl-time">0:00</span>' +
       '<button type="button" class="fl-close" aria-label="Stop and close player">×</button>' +
     '</div>';
   document.body.appendChild(wrap);
+  requestAnimationFrame(function () { wrap.classList.add('fl-ready'); });
   var open = wrap.querySelector('.fl-open'), bar = wrap.querySelector('.fl-bar'),
       play = wrap.querySelector('.fl-play'), range = wrap.querySelector('input'),
       time = wrap.querySelector('.fl-time'),
@@ -24,6 +25,7 @@
       lbl = wrap.querySelector('.fl-lbl'), sub = wrap.querySelector('.fl-sub');
   bar.setAttribute('aria-label', 'Audio player: ' + title);
   var started = false, timer = null;
+  bar.inert = true; bar.setAttribute('aria-hidden', 'true');
   function fmt(t) { t = Math.floor(t || 0); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); }
   function pill() {
     var on = !audio.paused;
@@ -40,9 +42,16 @@
     play.setAttribute('aria-label', on ? 'Pause' : 'Play');
     pill();
   }
+  function setOpen(on) {
+    wrap.classList.toggle('is-open', on);
+    bar.inert = !on; open.inert = on;
+    bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+    open.setAttribute('aria-hidden', on ? 'true' : 'false');
+    document.body.classList.toggle('fl-on', on);
+  }
   function collapse() {
     clearTimeout(timer);
-    bar.hidden = true; open.hidden = false; document.body.classList.remove('fl-on'); pill();
+    setOpen(false); pill();
   }
   function arm() {
     clearTimeout(timer);
@@ -52,8 +61,8 @@
     }, 4000);
   }
   function expand(viaKeyboard) {
-    open.hidden = true; bar.hidden = false; document.body.classList.add('fl-on');
-    if (viaKeyboard) play.focus();
+    setOpen(true);
+    if (viaKeyboard) setTimeout(function () { play.focus(); }, 50);
     arm();
   }
   open.addEventListener('click', function (e) {
@@ -72,7 +81,7 @@
   audio.addEventListener('timeupdate', function () {
     if (!range.matches(':active')) range.value = Math.floor(audio.currentTime);
     time.textContent = fmt(audio.currentTime) + (audio.duration ? ' / ' + fmt(audio.duration) : '');
-    if (!open.hidden) pill();
+    if (!wrap.classList.contains('is-open')) pill();
   });
   range.addEventListener('input', function () { audio.currentTime = +range.value; });
 })();

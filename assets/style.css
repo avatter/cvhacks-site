@@ -582,3 +582,18 @@ body.fl-on{padding-bottom:5.5rem}
 .fl-bar{width:min(24rem,calc(100vw - 1.5rem));gap:.7rem;padding:.5rem .7rem}
 .fl-play{width:2.3rem;height:2.3rem}
 @media (max-width:560px){.fl-bar{width:min(24rem,calc(100vw - 1.5rem))}.fl-time{display:inline}}
+
+/* smooth open/close for the floating player */
+.fl{display:grid;justify-items:end;align-items:end;pointer-events:none}
+.fl>*{grid-area:1/1;pointer-events:auto}
+.fl-bar[hidden],.fl-open[hidden]{display:flex}
+.fl-bar{opacity:0;visibility:hidden;clip-path:inset(0 0 0 55% round 999px);transform:translateY(4px)}
+.fl-open{opacity:1;transform:none}
+.fl.is-open .fl-bar{opacity:1;visibility:visible;clip-path:inset(0 0 0 0 round 16px);transform:none}
+.fl.is-open .fl-open{opacity:0;visibility:hidden;transform:scale(.92)}
+.fl-ready .fl-bar{transition:clip-path .38s cubic-bezier(.22,.8,.24,1),opacity .22s ease,transform .38s cubic-bezier(.22,.8,.24,1),visibility 0s linear .38s}
+.fl-ready.is-open .fl-bar{transition:clip-path .38s cubic-bezier(.22,.8,.24,1),opacity .18s ease,transform .38s cubic-bezier(.22,.8,.24,1),visibility 0s}
+.fl-ready .fl-open{transition:opacity .2s ease .12s,transform .3s cubic-bezier(.22,.8,.24,1) .08s,visibility 0s linear 0s}
+.fl-ready.is-open .fl-open{transition:opacity .12s ease,transform .2s ease,visibility 0s linear .2s}
+.fl-ready .fl-sub,.fl-ready .fl-lbl{transition:opacity .2s}
+@media (prefers-reduced-motion:reduce){.fl-ready .fl-bar,.fl-ready.is-open .fl-bar,.fl-ready .fl-open,.fl-ready.is-open .fl-open{transition:opacity .01s,visibility 0s}}
