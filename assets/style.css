@@ -597,3 +597,7 @@ body.fl-on{padding-bottom:5.5rem}
 .fl-ready.is-open .fl-open{transition:opacity .12s ease,transform .2s ease,visibility 0s linear .2s}
 .fl-ready .fl-sub,.fl-ready .fl-lbl{transition:opacity .2s}
 @media (prefers-reduced-motion:reduce){.fl-ready .fl-bar,.fl-ready.is-open .fl-bar,.fl-ready .fl-open,.fl-ready.is-open .fl-open{transition:opacity .01s,visibility 0s}}
+
+/* small side note inside a chapter, not read aloud */
+.prose .sidenote{margin:1.4rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--line);color:var(--soft);font-size:.92em}
+.prose .sidenote p{margin:0}
