@@ -493,3 +493,52 @@ mark.robot{background:#ffd9d4}mark.filler{background:#ffe9a8}mark.weak{backgroun
 
 .site-nav .ns{display:none}
 @media (max-width:520px){.site-nav .nl{display:none}.site-nav .ns{display:inline}.site-nav{gap:.3rem .9rem}}
+
+/* Coach benchmark */
+.bench{margin:2.6rem 0;padding:1.6rem 1.6rem 1.2rem;border:2px solid var(--ink);border-radius:var(--r)}
+.bench h2{margin-top:0}
+.bench-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0}
+.bench-stats p{margin:0;padding:1rem 1.1rem;background:var(--wash);border-radius:10px;line-height:1.3}
+.bench-stats strong{display:block;font-family:var(--display);font-weight:400;font-size:2.7rem;line-height:1;color:var(--ink)}
+.bench-stats small{font-size:1.3rem;color:var(--soft)}
+.bench-stats span{display:block;margin-top:.35rem;color:var(--soft);font-size:.92rem}
+.bench-table{width:100%;border-collapse:collapse;font-size:.95rem;margin:1rem 0 1.2rem;font-variant-numeric:tabular-nums}
+.bench-table caption{text-align:left;color:var(--soft);font-size:.88rem;padding-bottom:.4rem}
+.bench-table th,.bench-table td{padding:.5rem .6rem;border-bottom:1px solid var(--line);text-align:right}
+.bench-table th:first-child{text-align:left;font-weight:400}
+.bench-table thead th{font-weight:700;font-size:.85rem;border-bottom:2px solid var(--ink)}
+.bench-table td.win{font-weight:700;color:var(--green-ink)}
+.bench-table tfoot th,.bench-table tfoot td{font-weight:700;border-bottom:0;border-top:2px solid var(--ink)}
+.bench-more{margin-top:.4rem;border-top:1px solid var(--line);padding-top:.6rem}
+.bench-more summary{cursor:pointer;font-weight:700;padding:.4rem 0}
+.bench-more p,.bench-more ul{font-size:.95rem}
+@media (max-width:620px){.bench{padding:1.2rem 1rem .8rem}.bench-stats{grid-template-columns:1fr}.bench-table{font-size:.85rem}.bench-table th,.bench-table td{padding:.45rem .3rem}}
+
+/* Explanatory graphics */
+.diag{margin:2.2rem 0;padding:1.5rem;border-radius:var(--r);background:var(--wash)}
+.diag figcaption{margin-top:1.1rem;font-size:.92rem;color:var(--soft);line-height:1.5}
+.df-cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.df-cols>div{background:#fff;border-radius:10px;padding:1.1rem 1.2rem}
+.df-need{border:2px solid var(--ink)}
+.df-got{border:2px dashed #b9bdb0}
+.df-h{font-family:var(--display);text-transform:uppercase;font-size:1.45rem;line-height:1;margin:0 0 .8rem}
+.diag ul{list-style:none;margin:0;padding:0}
+.diag li{padding:.42rem 0 .42rem 1.9rem;position:relative;border-top:1px solid var(--line);line-height:1.35}
+.diag li:first-child{border-top:0}
+.df-need li::before{content:"";position:absolute;left:.1rem;top:.55rem;width:1.15rem;height:1.15rem;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%23111' stroke-width='2'/%3E%3C/svg%3E") center/80% no-repeat}
+.df-got li{color:var(--soft)}
+.df-got li::before{content:"";position:absolute;left:.1rem;top:.55rem;width:1.15rem;height:1.15rem;border-radius:50%;border:2px solid #b9bdb0;box-sizing:border-box;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 5l6 6M11 5l-6 6' stroke='%23999' stroke-width='1.8'/%3E%3C/svg%3E") center/70% no-repeat}
+.df-got q{quotes:"“" "”"}
+.df-verdict{margin:.8rem 0 0;font-weight:700;font-size:.92rem}
+.db-before,.db-after{margin:0;display:flex;align-items:baseline;gap:.9rem;flex-wrap:wrap}
+.db-before{color:var(--soft);margin-bottom:1.3rem}
+.db-before s{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.db-tag{flex:none;width:7.2rem;font-size:.8rem;font-weight:700;color:var(--soft)}
+.db-after .db-tag{color:var(--green-ink)}
+.db-line{flex:1;min-width:15rem;display:flex;flex-wrap:wrap;gap:.2rem .5rem;font-weight:700;font-size:1.12rem;line-height:1.35}
+.db-part{display:inline-flex;flex-direction:column}
+.db-part>span{border-bottom:4px solid var(--green);padding-bottom:.2rem}
+.db-part.p1>span{border-color:var(--ink)}
+.db-part.p3>span{border-color:#b9bdb0}
+.db-part em{font-style:normal;font-weight:400;font-size:.78rem;color:var(--soft);margin-top:.35rem}
+@media (max-width:620px){.df-cols{grid-template-columns:1fr}.diag{padding:1.1rem}.db-before,.db-after{flex-direction:column;gap:.45rem}.db-tag{width:auto}.db-line{min-width:0}}
