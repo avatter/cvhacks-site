@@ -33,6 +33,36 @@
 </ul>
 <p>It never invents facts. If a number would help, it asks you for one. And it answers in your language.</p>
 
+<section class="bench" aria-labelledby="bench-h">
+<h2 id="bench-h">Tested blind: 5 out of 5</h2>
+<p>We ran a small blind test. The same AI model wrote résumés for five fictional applicants, once with the coach and once without. A separate AI reviewer scored all ten without knowing which was which.</p>
+<div class="bench-stats">
+<p><strong>5 of 5</strong><span>comparisons won by the version written with the coach</span></p>
+<p><strong>91.4 <small>vs.</small> 89.7</strong><span>average score out of 100, with the coach vs. standard ChatGPT</span></p>
+</div>
+<table class="bench-table">
+<caption>Score out of 100 for each test case</caption>
+<thead><tr><th scope="col">Applicant</th><th scope="col">Standard ChatGPT</th><th scope="col">With the coach</th></tr></thead>
+<tbody>
+<tr><th scope="row">Graduate, first job</th><td>89.5</td><td class="win">92.0</td></tr>
+<tr><th scope="row">Senior backend engineer</th><td>91.0</td><td class="win">93.0</td></tr>
+<tr><th scope="row">Returning tech journalist</th><td>90.5</td><td class="win">92.0</td></tr>
+<tr><th scope="row">Teacher changing careers</th><td>89.5</td><td class="win">90.5</td></tr>
+<tr><th scope="row">Marketing executive</th><td>88.0</td><td class="win">89.5</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Average</th><td>89.7</td><td class="win">91.4</td></tr></tfoot>
+</table>
+<p>The margins are small, because standard ChatGPT already writes decent résumés. On facts, fit with the job ad and achievements, both versions scored the same. The coach was ahead on wording, structure and plain-text formatting.</p>
+<details class="bench-more"><summary>How we tested, and what it doesn’t prove</summary>
+<ul>
+<li>Five fictional applicants, each with a matching job ad. The test ran in German.</li>
+<li>The same AI model, the same applicant data and the same task, run once with and once without the CV HACKS Coach.</li>
+<li>The two résumés for each applicant were labeled X and Y at random. A separate AI reviewer scored all ten against the original data and the job ad, without knowing which version came from where.</li>
+<li>Criteria: factual accuracy 25%, fit with the job ad 25%, how achievements are presented 20%, writing 15%, structure and readability 10%, plain-text ATS compatibility 5%. Each scored from 0 to 10.</li>
+</ul>
+<p>This is a small, preliminary test, not a scientific study. Five cases and one AI reviewer are too few for firm conclusions, and the reviewer itself called gaps of one to two and a half points small. The ATS score only looks at how the text is structured; no real applicant tracking system was used. And it doesn’t show that you’ll get more interviews.</p>
+</details>
+</section>
 
 <h2>Install it in Claude</h2>
 <ol>
