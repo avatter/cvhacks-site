@@ -601,3 +601,8 @@ body.fl-on{padding-bottom:5.5rem}
 /* small side note inside a chapter, not read aloud */
 .prose .sidenote{margin:1.4rem 0;padding:.2rem 0 .2rem 1rem;border-left:3px solid var(--line);color:var(--soft);font-size:.92em}
 .prose .sidenote p{margin:0}
+
+/* CC license icons */
+.cc{display:inline-flex;align-items:center;gap:.35rem;white-space:nowrap}
+.cc-ico{display:inline-flex;gap:.12rem}
+.cc-ico svg{width:1.05em;height:1.05em;fill:currentColor}
