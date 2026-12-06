@@ -97,7 +97,7 @@ hr{border:0;border-top:1px solid var(--line);margin:3rem 0 1.5rem}
 .cards a{display:flex;flex-direction:column;height:100%;padding:1.2rem 1.3rem 1.1rem;border:1px solid var(--line);border-radius:var(--r);color:var(--ink);text-decoration:none;background:#fff}
 .cards a:hover{border-color:var(--ink)}
 .cards a:hover .t{text-decoration:underline}
-.cards .num{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--green)}
+.cards .num{font-family:var(--display);font-size:2.6rem;line-height:1;color:#5e8c00}
 .cards .t{font-weight:700;font-size:1.08rem;line-height:1.3;margin:.5rem 0 .4rem}
 .cards .d{color:var(--soft);font-size:.92rem;line-height:1.5;flex:1}
 .cards .m{font-size:.8rem;color:var(--soft);margin-top:.9rem}
@@ -337,8 +337,11 @@ mark.robot{background:#ffd9d4}mark.filler{background:#ffe9a8}mark.weak{backgroun
 /* clickable checklist */
 .check{cursor:pointer;border-radius:6px;transition:background .15s}
 .check:hover{background:#f7fbee}
-.check[aria-checked="true"]::before{background:var(--green);border-color:var(--green);content:"✓";display:grid;place-items:center;font-size:.8rem;font-weight:700;line-height:1}
-.check[aria-checked="true"]{color:var(--soft)}
+.check.js::before{content:none}
+.check-box{position:absolute;left:0;top:.28em;width:1.15rem;height:1.15rem;margin:0;padding:0;border:2px solid var(--ink);border-radius:4px;background:#fff;cursor:pointer;display:grid;place-items:center;font:700 .8rem/1 inherit;color:var(--ink)}
+.check.is-on .check-box{background:var(--green);border-color:var(--green)}
+.check.is-on .check-box::after{content:"✓"}
+.check.is-on{color:var(--soft)}
 .check-progress{position:sticky;top:.6rem;z-index:5;display:flex;align-items:center;gap:1rem;padding:.7rem 1rem;margin:0 0 2rem;background:#fff;border:2px solid var(--ink);border-radius:var(--r)}
 .check-progress p{margin:0;white-space:nowrap;font-size:.95rem}
 .cp-bar{flex:1;height:8px;background:#e8eae3;border-radius:99px;overflow:hidden}

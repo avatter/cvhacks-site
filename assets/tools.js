@@ -205,13 +205,18 @@ if(checks.length&&document.getElementById('check-progress')){
   var KEY='cvhacks-checklist', state={};
   try{state=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){state={}}
   var save=function(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}};
-  var count=function(){var n=0;checks.forEach(function(c){if(c.getAttribute('aria-checked')==='true')n++});
+  var count=function(){var n=0;checks.forEach(function(c){if(c.classList.contains('is-on'))n++});
     $('#cp-count').textContent=n;$('#cp-total').textContent=checks.length;$('#cp-bar').style.width=(n/checks.length*100)+'%';
     $('#check-progress').classList.toggle('done',n===checks.length)};
-  checks.forEach(function(c,i){c.setAttribute('role','checkbox');c.setAttribute('tabindex','0');c.setAttribute('aria-checked',state[i]?'true':'false');
-    var t=function(e){if(e.target.closest('a'))return;var on=c.getAttribute('aria-checked')!=='true';c.setAttribute('aria-checked',on?'true':'false');state[i]=on;save();count()};
-    c.addEventListener('click',t);c.addEventListener('keydown',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();t(e)}})});
-  $('#cp-reset').addEventListener('click',function(){state={};save();checks.forEach(function(c){c.setAttribute('aria-checked','false')});count()});
+  var setOn=function(c,on){c.classList.toggle('is-on',on);c.querySelector('.check-box').setAttribute('aria-checked',on?'true':'false')};
+  checks.forEach(function(c,i){
+    var b=document.createElement('button');b.type='button';b.className='check-box';b.setAttribute('role','checkbox');
+    var s=c.querySelector('strong');b.setAttribute('aria-label',(s?s.textContent:c.textContent).trim());
+    c.insertBefore(b,c.firstChild);c.classList.add('js');setOn(c,!!state[i]);
+    var t=function(e){if(e&&e.target.closest('a'))return;var on=!c.classList.contains('is-on');setOn(c,on);state[i]=on;save();count()};
+    c.addEventListener('click',function(e){if(e.target.closest('.check-box'))return;t(e)});
+    b.addEventListener('click',function(){t()})});
+  $('#cp-reset').addEventListener('click',function(){state={};save();checks.forEach(function(c){setOn(c,false)});count()});
   count();
 }
 
