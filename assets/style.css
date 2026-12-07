@@ -645,3 +645,16 @@ body.fl-on{padding-bottom:5.5rem}
 .eb-inside img{width:100%;height:auto;border:1px solid #ddd;border-radius:3px;box-shadow:0 6px 18px rgba(30,40,10,.12)}
 .eb-inside figcaption{grid-column:1/-1;font-size:.85rem;color:var(--soft)}
 @media (max-width:760px){.eb-hero .inner{grid-template-columns:1fr;gap:2rem}.eb-cover{width:11rem}.eb-toc{grid-template-columns:1fr}}
+/* to go hub + e-book cross links */
+.tg-tiles{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin:1rem 0 2rem}
+.tg-tile{display:grid;grid-template-columns:9rem 1fr;gap:1.4rem;align-items:start;padding:1.5rem;border:2px solid var(--line,#e2e2e2);border-radius:var(--r,10px);text-decoration:none;color:var(--ink);background:#fff;transition:border-color .15s}
+.tg-tile:hover,.tg-tile:focus-visible{border-color:var(--ink)}
+.tg-tile img{width:100%;height:auto;border-radius:6px;display:block;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.tg-body{display:flex;flex-direction:column;gap:.7rem;align-items:flex-start}
+.tg-title{font-family:var(--display);font-size:2rem;line-height:1;text-transform:uppercase}
+.tg-text{line-height:1.5}
+.eb-end{display:grid;grid-template-columns:5.5rem 1fr;gap:1.2rem;align-items:center;margin:2.5rem 0 0;padding:1.2rem;border:2px solid var(--green,#7fbb00);border-radius:var(--r,10px)}
+.eb-end img{width:100%;height:auto;border-radius:3px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.eb-end p{margin:0 0 .5rem}
+.chapter-head .formats{margin:.6rem 0 0}
+@media (max-width:760px){.tg-tiles{grid-template-columns:1fr}.tg-tile{grid-template-columns:6.5rem 1fr;padding:1.1rem;gap:1rem}.tg-title{font-size:1.6rem}}
