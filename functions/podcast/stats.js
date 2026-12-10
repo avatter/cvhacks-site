@@ -11,12 +11,12 @@ export async function onRequestGet({ request, env }) {
   if (!env.STATS_KEY || key !== env.STATS_KEY) return new Response('Not found', { status: 404 });
   if (!env.STATS) return new Response('No database bound as STATS', { status: 500 });
   const q = (sql) => env.STATS.prepare(sql).all().then(r => r.results);
-  const where = "WHERE source != 'Bots'";
+  const where = "WHERE source != 'Bots'"; // older rows only; bots are no longer stored
   const [eps, chapters, days, sources, total] = await Promise.all([
     q(`SELECT file, SUM(n) t, SUM(CASE WHEN day >= date('now','-6 days') THEN n ELSE 0 END) w FROM downloads ${where} AND file LIKE 'cvhacks-podcast%' GROUP BY file ORDER BY file`),
     q(`SELECT file, SUM(n) t, SUM(CASE WHEN day >= date('now','-6 days') THEN n ELSE 0 END) w FROM downloads ${where} AND file NOT LIKE 'cvhacks-podcast%' GROUP BY file ORDER BY t DESC`),
     q(`SELECT day, SUM(CASE WHEN file LIKE 'cvhacks-podcast%' THEN n ELSE 0 END) p, SUM(CASE WHEN file NOT LIKE 'cvhacks-podcast%' THEN n ELSE 0 END) c FROM downloads ${where} GROUP BY day ORDER BY day DESC LIMIT 30`),
-    q(`SELECT source, SUM(n) t FROM downloads GROUP BY source ORDER BY t DESC`),
+    q(`SELECT source, SUM(n) t FROM downloads ${where} GROUP BY source ORDER BY t DESC`),
     q(`SELECT MIN(day) since, SUM(n) t FROM downloads ${where}`),
   ]);
   const name = f => f.replace(/\.mp3$/, '').replace(/^cvhacks-podcast-ep0?/, 'Episode ').replace(/^cvhacks-podcast-01-.*/, 'Overview (50 min)').replace(/-[0-9a-f]{8}$/, '');
@@ -26,7 +26,7 @@ export async function onRequestGet({ request, env }) {
 table{border-collapse:collapse;width:100%;margin-bottom:1.5rem}td,th{border-bottom:1px solid #ddd;padding:.35rem .5rem;text-align:left}
 .n,th:not(:first-child){text-align:right}h1{margin-bottom:.2rem}p{color:#555}</style></head><body>
 <h1>CV HACKS audio downloads</h1>
-<p>Counted since ${esc(total[0]?.since || '–')}: ${esc(total[0]?.t || 0)} downloads, bots excluded. Apple Podcasts and other apps download directly from cvhacks.com; Spotify keeps its own copy, so Spotify listens appear only in Spotify for Creators.</p>
+<p>Counted since ${esc(total[0]?.since || '–')}: ${esc(total[0]?.t || 0)} downloads (bots and crawlers are not counted). Apple Podcasts and other apps download directly from cvhacks.com; Spotify keeps its own copy, so Spotify listens appear only in Spotify for Creators.</p>
 ${table('Podcast episodes', ['Episode', 'Last 7 days', 'Total'], eps.map(r => [name(r.file), r.w, r.t]))}
 ${table('Chapter audio', ['Chapter', 'Last 7 days', 'Total'], chapters.map(r => [name(r.file), r.w, r.t]))}
 ${table('By app', ['App', 'Total'], sources.map(r => [r.source, r.t]))}
