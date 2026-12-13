@@ -436,6 +436,8 @@ mark.robot{background:#ffd9d4}mark.filler{background:#ffe9a8}mark.weak{backgroun
 @media (prefers-reduced-motion:reduce){.cd-units [data-u=s]{transition:none}}
 
 .hero .origin{margin:.7rem 0 0;font-size:.98rem;max-width:34rem;opacity:.85}
+.hero .origin a{color:var(--ink);font-weight:700;text-decoration-thickness:2px}
+.hero .origin a:hover{text-decoration-thickness:3px}
 .hero .actions{align-items:center}
 .hero .nosign{font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:.45rem}
 .hero .nosign::before{content:"✓";display:grid;place-items:center;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--ink);color:var(--green);font-size:.75rem}
